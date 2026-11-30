@@ -7,27 +7,36 @@
 
 ## Descripción
 
-Este repositorio corresponde al desarrollo de la Tarea 5 – Evaluación Final: Sustentación Crítica del Proyecto de Automatización. Su propósito es integrar y normalizar los módulos desarrollados durante el curso dentro de una arquitectura de software común, aplicando el estándar PEP 8, control de versiones mediante GitHub y criterios de eficiencia computacional.
+Este repositorio corresponde al desarrollo de la Tarea 5 – Evaluación Final:
+Sustentación Crítica del Proyecto de Automatización.
 
-El proyecto integra componentes relacionados con lógica de control industrial, estructuras de datos para sensores y evaluación eficiente de variables físicas.
+El propósito del proyecto es integrar y normalizar los módulos desarrollados
+durante el curso dentro de una arquitectura de software común, aplicando el
+estándar PEP 8, control de versiones mediante GitHub y criterios de eficiencia
+computacional.
 
-## Organización inicial
+El sistema integra componentes relacionados con lógica de control industrial,
+estructuras de datos para sensores y evaluación eficiente de variables físicas.
+
+## Estructura inicial
 
 - `main.py`: punto de entrada del sistema integrado.
 - `modules/`: módulos desarrollados y normalizados.
 - `tests/`: pruebas básicas de funcionamiento.
 - `docs/`: documentación y evidencias del proyecto.
 
-## Roles
+## Roles técnicos
 
-La actividad es de carácter colaborativo. Para iniciar el desarrollo se asume provisionalmente:
+La actividad es de carácter colaborativo. Para iniciar el desarrollo se asume
+provisionalmente:
 
-- **Líder de Integración:** Malory Alexandra Herrera Fernández
-- **Auditor PEP 8:** Malory Alexandra Herrera Fernández
-- **Redactor Técnico:** disponible para integrante activo del grupo
-- **Revisor de Calidad:** disponible para integrante activo del grupo
+- **Líder de Integración:** Malory Alexandra Herrera Fernández.
+- **Auditor PEP 8:** Malory Alexandra Herrera Fernández.
+- **Redactor Técnico:** disponible para integrante activo del grupo.
+- **Revisor de Calidad:** disponible para integrante activo del grupo.
 
-Los roles podrán redistribuirse si otros integrantes del grupo se vinculan oportunamente al desarrollo.
+Los roles podrán redistribuirse si otros integrantes del grupo se vinculan
+oportunamente al desarrollo.
 
 ## Estado del proyecto
 
